@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Probability Notes</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.8;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+        .header-info {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .header-info p {
+            margin: 5px 0;
+            font-weight: bold;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+        .concept-box {
+            background-color: #f8f9fa;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .formula {
+            background-color: #fff9e6;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        ul {
+            margin: 15px 0;
+        }
+        li {
+            margin: 10px 0;
+        }
+        .star {
+            color: #f39c12;
+            font-size: 18px;
+        }
+        hr {
+            border: none;
+            border-top: 2px solid #e0e0e0;
+            margin: 30px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PROBABILITY - Class Notes</h1>
+        
+        <div class="header-info">
+            <p><strong>Name:</strong> Vaghela Jayesh N....</p>
+            <p><strong>Class:</strong> A - CE</p>
+            <p><strong>Enrollment No:</strong> 20230900400518</p>
+        </div>
+
+        <hr>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Definition</h2>
+            <p>→ A measure of uncertainty of events in a random experiment.</p>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Conditional Probability</h2>
+            <p>→ <strong>The Probability of the events E</strong> is called the conditional Probability of E given that F has already occurred, any is denoted by P(E/F).</p>
+            <div class="formula">
+                <strong>Formula:</strong><br>
+                P(E/F) = P(E∩F)/P(F), P(F) ≠ 0
+            </div>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Properties</h2>
+            <ol>
+                <li><strong>If E and S are the events of a simple space say,</strong><br>
+                    S, P(S/F) = P(F/F) = 1</li>
+                <li><strong>If A and B are two events in a simple space,</strong><br>
+                    P(A∪B)/F) = P(A/F) + P(B/F) - P(A∩B)/F)</li>
+                <li>P(A'/B) = 1 - P(A/B)</li>
+            </ol>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Random Variable</h2>
+            <p>→ <strong>Real valued function whose domain is the sample space of a random experiment.</strong></p>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Probability Distribution</h2>
+            <p><strong>X:</strong> X₁, X₂, ... Xₙ</p>
+            <p><strong>P(X):</strong> P₁, P₂, ... Pₙ</p>
+            <p><strong>where</strong> Pᵢ > 0, ΣPᵢ = 1, i = 1, 2, ... n</p>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Multiplication Theorem</h2>
+            <p>→ If E and F are independent, then P(E∩F) = P(E) P(F)</p>
+            <p>→ P(E/F) = P(E), P(F) ≠ 0</p>
+            <p>→ P(F/E) = P(F), P(E) ≠ 0</p>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Total Probability</h2>
+            <div class="formula">
+                <strong>Formula:</strong><br>
+                P(A) = P(E₁)P(A/E₁) + P(E₂)P(A/E₂) + ... + P(Eₙ)P(A/Eₙ)
+            </div>
+            <p><strong>where,</strong> E₁, E₂, ... Eₙ are mutually exclusive and exhaustive events.</p>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Bayes Theorem</h2>
+            <p>→ <strong>If E₁, E₂, ... Eₙ are events which constitute a Partition of sample space S,</strong> i.e., E₁, E₂, ... Eₙ are Pairwise disjoint and E₁∪E₂∪...∪Eₙ = S and A be any event with non-zero Probability, then:</p>
+            <div class="formula">
+                <strong>Formula:</strong><br>
+                P(Eᵢ/A) = [P(Eᵢ)P(A/Eᵢ)] / [Σ P(Eⱼ)P(A/Eⱼ)]<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;= P(Eᵢ)P(A/Eᵢ) / [Σ P(Eⱼ)P(A/Eⱼ)]
+            </div>
+        </div>
+
+        <div class="concept-box">
+            <h2><span class="star">⭐</span> Bernoulli Trials</h2>
+            <ul>
+                <li>→ The numbers of trials should be <strong>finite</strong>.</li>
+                <li>→ Each trial should be <strong>independent</strong>.</li>
+                <li>→ Each trial should have only <strong>two Possible outcomes</strong> - success and failure.</li>
+                <li>→ The Probability of successes P(X=x) is also denoted by P(X) is given as:</li>
+            </ul>
+            <div class="formula">
+                <strong>Formula:</strong><br>
+                P(x) = ⁿCₓ qⁿ⁻ˣ pˣ, X = 0, 1, ... m (q = 1-P)
+            </div>
+        </div>
+
+        <hr>
+
+        <div style="background-color: #e8f4f8; padding: 20px; border-radius: 5px; margin-top: 30px;">
+            <h2 style="border: none; padding: 0; margin-top: 0;">Summary</h2>
+            <p>These notes cover the fundamental concepts of Probability including:</p>
+            <ul>
+                <li>Basic definitions</li>
+                <li>Conditional probability</li>
+                <li>Key properties and theorems</li>
+                <li>Random variables and distributions</li>
+                <li>Multiplication, Total Probability, and Bayes theorems</li>
+                <li>Bernoulli Trials</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
