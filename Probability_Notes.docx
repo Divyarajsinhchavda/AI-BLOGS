@@ -1,0 +1,61 @@
+PROBABILITY NOTES
+
+Student Information:
+Name: Vaghela Jayesh N.
+Class: A - CE
+Enrollment No: 202309050401518
+
+======================================
+
+PROBABILITY
+
+★ DEFINITION:
+→ A measure of uncertainty of events in a random experiment.
+
+★ CONDITIONAL PROBABILITY:
+→ The probability of the event E is called the conditional probability of E given that F has already occurred, and is denoted by P(E|F).
+
+P(E|F) = P(E∩F)/P(F), P(F)≠0
+
+★ THEOREMS:
+
+★ MULTIPLICATION THEOREM:
+→ If A and E are independent, then P(E∩F) = P(E) × P(F)
+→ P(E|F) = P(E), P(F) ≠ 0
+→ P(F|E) = P(F), P(E) ≠ 0
+
+★ TOTAL PROBABILITY:
+→ P(A) = P(E₁) × P(A|E₁) + P(E₂) × P(A|E₂) + ... + P(Eₙ) × P(A|Eₙ)
+→ Where E₁, E₂, ... Eₙ are mutually exclusive and exhaustive events.
+
+★ BAYES' THEOREM:
+→ If E₁, E₂, ... Eₙ are events which constitute a partition of sample space S, i.e., E₁, E₂, ... Eₙ are pairwise disjoint and E₁ ∪ E₂ ∪ ... ∪ Eₙ = S and A be any event with non-zero probability, then:
+
+P(Eᵢ|A) = [P(Eᵢ) × P(A|Eᵢ)] / [Σ P(Eⱼ) × P(A|Eⱼ)] for j=1 to n
+
+★ PROPERTIES:
+1. If E and S are the events of a sample space S₁₁, S(A∪S) = P(A|S) = 1
+
+2. If A and B are two events in a sample space, P(A∪B|S) = P(A|S) + P(B|S) - P(A∩B|S)
+
+3. P(A|B) = 1 - P(A'|B)
+
+★ RANDOM VARIABLE:
+→ Real valued function whose domain is the sample space of a random experiment.
+
+★ PROBABILITY DISTRIBUTION:
+→ X: X₁, X₂, ... Xₙ
+→ P(X): P₁, P₂, ... Pₙ
+→ Where Pᵢ > 0, Σ Pᵢ = 1, i = 1, 2, ... n
+
+★ BERNOULLI TRIALS:
+→ The number of trials should be finite.
+→ Each trial should be independent.
+→ Each trial should have only two possible outcomes: success and failure.
+→ The probability of success P(X = x) is denoted by P and is given as:
+
+→ P(X = x) = ⁿCₓ × pˣ × qⁿ⁻ˣ, X = 0, 1, ... n  (q = 1 - p)
+
+======================================
+
+END OF NOTES
